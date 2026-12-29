@@ -10,7 +10,7 @@ The project uses a **synthetic dataset** created for analytical practice. It doe
 
 ## Dashboard preview
 
-![NovaRetail sales dashboard](images/dashboard.png)
+![NovaRetail sales dashboard](Images/Dashboard.png)
 
 ## Business questions
 
