@@ -23,7 +23,7 @@ The project uses a **synthetic dataset** created for analytical practice. It doe
 
 ## Dataset
 
-[Download the raw dataset](data/NovaRetail_Raw_Dataset.xlsx)
+[Download the raw dataset](Data/NovaRetail_Raw_Dataset.xlsx)
 
 | Table | Records |
 | --- | ---: |
