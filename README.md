@@ -84,7 +84,7 @@ Revenue and cost calculations include completed sales only. Gross profit is net 
 
 ## Monthly sales trends
 
-![Monthly sales and revenue growth]([images/sales_trends.png](https://github.com/lamoski/NovaRetail-Excel-Sales-Analytics/blob/main/Images/Sales_Trends.png))
+![Monthly sales and revenue growth](Images/Sales_Trends.png)
 
 ## Assumptions and limitations
 
