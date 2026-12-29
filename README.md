@@ -112,7 +112,7 @@ NovaRetail-Excel-Sales-Analytics/
 
 ## How to explore the project
 
-Download the [analysis workbook](analysis/NovaRetail_Analysis.xlsx) and open it in a recent desktop version of Microsoft Excel (Microsoft 365 recommended for dynamic array functions).
+Download the [analysis workbook](Analysis/NovaRetail_Analysis.xlsx) and open it in a recent desktop version of Microsoft Excel (Microsoft 365 recommended for dynamic array functions).
 
 - Open the **Dashboard** worksheet to explore sales by store, category and year.
 - Open **Monthly Trends** for revenue, gross profit and month-over-month revenue growth.
